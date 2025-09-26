@@ -1,0 +1,1 @@
+export default function About(){ return (<section className='max-w-6xl mx-auto px-6 py-20'><h1 className='text-4xl text-primary font-bold mb-4'>About DuplicateFinder</h1><p className='text-neutral-400'>We help users reclaim storage by detecting duplicate & similar images with high accuracy — all processed locally for privacy. Cross-platform: Windows & Mac.</p></section>); }
